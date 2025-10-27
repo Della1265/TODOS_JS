@@ -1,0 +1,21 @@
+# Dependências
+node_modules/
+
+# Arquivos da IDE
+.vscode/
+
+# Arquivos de Sistema
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Cache NPM
+.npm
+
+# Pastas Temporárias
+tmp/
+temp/
